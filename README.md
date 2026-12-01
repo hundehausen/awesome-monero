@@ -174,6 +174,7 @@ A curated list of awesome Monero libraries, tools, and resources. More focused o
 
 - [Monerica](https://monerica.com/) - A directory for a Monero circular economy
 - [XMRBazaar](https://xmrbazaar.com/) - P2P marketplace that accepts Monero. It is similar to MoneroMarket and Facebook Marketplace. Messenger for buyer/seller is included with PGP encryption. (still in beta)
+- [PrivateByte](https://privatebyte.com/monero) - Unmetered KVM VPS hosting, WireGuard static IPv4 gateways, and non-expiring proxies with native per-invoice Monero (XMR) settlement and no ID/KYC.
 
 ## Point of Sale
 
