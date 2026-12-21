@@ -174,6 +174,7 @@ A curated list of awesome Monero libraries, tools, and resources. More focused o
 
 - [Monerica](https://monerica.com/) - A directory for a Monero circular economy
 - [XMRBazaar](https://xmrbazaar.com/) - P2P marketplace that accepts Monero. It is similar to MoneroMarket and Facebook Marketplace. Messenger for buyer/seller is included with PGP encryption. (still in beta)
+- [How to accept Monero without a payment processor](https://pennyops.github.io/guides/accept-monero-no-kyc/) - Guide comparing four self-hosted ways to take XMR (view-only wallet + subaddresses, BTCPay Monero plugin, MoneroPay, payment proofs), with follow-ups on payment proofs, URI/QR codes and view-only watching
 
 ## Point of Sale
 
