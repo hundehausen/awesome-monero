@@ -141,6 +141,7 @@ A curated list of awesome Monero libraries, tools, and resources. More focused o
 - [monostr](https://monostr.com) ([Source](https://github.com/schmidt1024/monostr)) - Android nostr client where likes and reposts can carry private Monero tips. On [F-Droid](https://f-droid.org/packages/com.monostr.app/) and [Zapstore](https://zapstore.dev/apps/com.monostr.app).
 - [Nerostr](https://github.com/pluja/nerostr) - nostr paid relay, but with monero
 - [nullsink](https://nullsink.is) ([Source](https://github.com/nullsink/nullsink)) - Account-less proxy for frontier-model APIs, paid in Monero. Mint a token, fund a single-use subaddress, call the official SDKs. No accounts, no logs.
+- [OpenGateway](https://api.open-gater.com) - Pay-as-you-go Claude and GPT API (OpenAI- and Anthropic-compatible) funded with Monero. No email or KYC; a key with a small trial credit is issued without sign-up.
 - [Split My Lunch](https://github.com/AlexAnarcho/split-my-lunch) - Allow co-workers to split the lunch bill in Monero
 - [XMR-T3-starter](https://gitlab.com/monero-studio/xmr-t3-starter) - A starter template for a T3 web app with monero-ts. t3-stack: nextjs (react), typescript, tailwind, trpc, prisma also includes: shadcn/ui, monero-ts
 - [XMRChat](https://github.com/XMRChat/xmrchat) ([Website](https://xmrchat.com)) - XMRChat is a tip-for-chat application. Users can set up a page and have others send chat messages in exchange for XMR. The application is built with a focus on privacy and security.
