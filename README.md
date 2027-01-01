@@ -174,6 +174,7 @@ A curated list of awesome Monero libraries, tools, and resources. More focused o
 
 - [Monerica](https://monerica.com/) - A directory for a Monero circular economy
 - [XMRBazaar](https://xmrbazaar.com/) - P2P marketplace that accepts Monero. It is similar to MoneroMarket and Facebook Marketplace. Messenger for buyer/seller is included with PGP encryption. (still in beta)
+- [NoIDeSim](https://www.noidesim.com/) - Travel eSIM for 180+ countries without ID or account. Accepts Monero, other crypto and Telegram Stars; Tor mirror available.
 
 ## Point of Sale
 
