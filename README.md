@@ -160,6 +160,7 @@ A curated list of awesome Monero libraries, tools, and resources. More focused o
 - [RetoSwap](https://github.com/retoaccess1/haveno-reto) - The first public haveno network. 
 - [Serai](https://github.com/serai-dex/serai) - Serai is a new DEX, built from the ground up, initially planning on listing Bitcoin, Ethereum, DAI, and Monero, offering a liquidity-pool-based trading experience. Funds are stored in an economically secured threshold-multisig wallet.
 - [BasicSwapDex](https://github.com/tecnovert/basicswap) ([Website](https://basicswapdex.com/)) - The BasicSwap DEX is a privacy-first and decentralized exchange which features cross-chain atomic swaps and a distributed order book.
+- [PRISMA DEX](https://prismadex.xyz) ([GitHub](https://github.com/collector32/prisma-dex-sdk)) - Zero-KYC self-custodial perpetuals DEX on Arbitrum One offering XMR-USD perpetuals up to 169x with 0.000% retail fees, 25 markets (BTC, ETH, SOL, XMR, ZEC, Gold), and 1-click 0% Fee Grid Bots.
 
 ## Atomic Swaps
 
